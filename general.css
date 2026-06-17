@@ -1,0 +1,192 @@
+
+:root {
+  --color-primary: #e67e22;
+  --color-primary-shade: #cf711f;
+  --color-primary-tint: #fdf2e9;
+  
+  --color-neutral-dark: #333;
+  --color-neutral-medium: #555;
+  --color-neutral-light: #767676;
+  --color-neutral-border: #eee;
+  --color-neutral-white: #fff;
+  
+  --font-family: "Rubik", sans-serif;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  /* 10px / 16px = 62.5% -> 1rem = 10px */
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--font-family);
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--color-neutral-medium);
+  background-color: var(--color-neutral-white);
+  overflow-x: hidden;
+}
+/* ---------------------------------------------------- */
+/* TYPOGRAPHY */
+/* ---------------------------------------------------- */
+.heading-primary,
+.heading-secondary,
+.heading-tertiary {
+  color: var(--color-neutral-dark);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.heading-primary {
+  font-size: 5.2rem;
+  line-height: 1.05;
+  margin-bottom: 3.2rem;
+}
+.heading-secondary {
+  font-size: 4.4rem;
+  line-height: 1.2;
+  margin-bottom: 9.6rem;
+}
+.heading-tertiary {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 3.2rem;
+}
+.subheading {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--color-primary-shade);
+  text-transform: uppercase;
+  margin-bottom: 1.6rem;
+  letter-spacing: 0.75px;
+}
+/* ---------------------------------------------------- */
+/* BUTTONS */
+/* ---------------------------------------------------- */
+.btn,
+.btn:link,
+.btn:visited {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 1.6rem 3.2rem;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+.btn--full:link,
+.btn--full:visited {
+  background-color: var(--color-primary);
+  color: var(--color-neutral-white);
+}
+.btn--full:hover,
+.btn--full:active {
+  background-color: var(--color-primary-shade);
+}
+.btn--outline:link,
+.btn--outline:visited {
+  background-color: var(--color-neutral-white);
+  color: var(--color-neutral-medium);
+  box-shadow: inset 0 0 0 3px var(--color-neutral-white);
+  border: 3px solid var(--color-neutral-border);
+}
+.btn--outline:hover,
+.btn--outline:active {
+  background-color: var(--color-primary-tint);
+  box-shadow: inset 0 0 0 3px var(--color-primary-tint);
+  border-color: var(--color-primary);
+  color: var(--color-neutral-dark);
+}
+.btn--form {
+  background-color: #45260a;
+  color: var(--color-primary-tint);
+  align-self: end;
+  padding: 1.2rem !important;
+  font-size: 1.8rem !important;
+}
+.btn--form:hover {
+  background-color: var(--color-neutral-white);
+  color: #45260a;
+}
+.link:link,
+.link:visited {
+  display: inline-block;
+  color: var(--color-primary);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+  transition: all 0.3s;
+}
+.link:hover,
+.link:active {
+  color: var(--color-primary-shade);
+  border-bottom: 1px solid transparent;
+}
+/* ---------------------------------------------------- */
+/* HELPER/UTILITY CLASSES */
+/* ---------------------------------------------------- */
+.container {
+  max-width: 120rem;
+  padding: 0 3.2rem;
+  margin: 0 auto;
+}
+.grid {
+  display: grid;
+  column-gap: 6.4rem;
+  row-gap: 9.6rem;
+}
+.grid:not(:last-child) {
+  margin-bottom: 9.6rem;
+}
+.grid--2-cols {
+  grid-template-columns: repeat(2, 1fr);
+}
+.grid--3-cols {
+  grid-template-columns: repeat(3, 1fr);
+}
+.grid--4-cols {
+  grid-template-columns: repeat(4, 1fr);
+}
+.grid--5-cols {
+  grid-template-columns: repeat(5, 1fr);
+}
+.grid--center-v {
+  align-items: center;
+}
+.margin-right-sm {
+  margin-right: 1.6rem !important;
+}
+.margin-bottom-md {
+  margin-bottom: 4.8rem !important;
+}
+.text-center {
+  text-align: center;
+}
+/* ---------------------------------------------------- */
+/* REUSABLE UI ELEMENTS */
+/* ---------------------------------------------------- */
+/* Custom Checkbox List */
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+.list-item {
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+.list-icon {
+  width: 3rem;
+  height: 3rem;
+  color: var(--color-primary);
+}

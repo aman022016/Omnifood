@@ -1,0 +1,222 @@
+@media (max-width: 1200px) {
+  html {
+    /* 9px / 16px = 56.25% -> 1rem = 9px */
+    font-size: 56.25%;
+  }
+  .grid {
+    column-gap: 4.8rem;
+    row-gap: 6.4rem;
+  }
+  .heading-primary {
+    font-size: 4.8rem;
+  }
+  .heading-secondary {
+    font-size: 3.6rem;
+  }
+  .heading-tertiary {
+    font-size: 2.6rem;
+  }
+  .hero {
+    gap: 4.8rem;
+  }
+  .pricing-plan {
+    width: 100%;
+  }
+}
+/* --- 944px (Tablets Landscape) --- */
+@media (max-width: 944px) {
+  html {
+    /* 8px / 16px = 50% -> 1rem = 8px */
+    font-size: 50%;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 6.4rem;
+    text-align: center;
+  }
+  .hero-description {
+    margin-bottom: 3.2rem;
+  }
+  .hero-img {
+    width: 80%;
+  }
+  .delivered-meals {
+    justify-content: center;
+    margin-top: 4.8rem;
+  }
+  .logos span {
+    font-size: 2rem;
+  }
+  .step-number {
+    font-size: 7.4rem;
+  }
+  /* Testimonials and Gallery */
+  .section-testimonials {
+    grid-template-columns: 1fr;
+  }
+  .testimonials-container {
+    padding: 6.4rem;
+  }
+  .gallery {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.2rem;
+    padding: 3.2rem;
+  }
+  /* Pricing */
+  .pricing-plan {
+    width: 85%;
+  }
+  
+  .pricing-plan--starter {
+    justify-self: center;
+  }
+  
+  .pricing-plan--complete {
+    justify-self: center;
+  }
+}
+/* --- 704px (Tablets Vertical) --- */
+@media (max-width: 704px) {
+  /* Mobile Navigation Button Display */
+  .btn-mobile-nav {
+    display: block;
+    z-index: 1000;
+  }
+  .main-nav {
+    background-color: rgba(253, 242, 233, 0.98);
+    backdrop-filter: blur(12px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    transform: translateX(100%);
+    transition: all 0.4s cubic-bezier(0.075, 0.82, 0.165, 1);
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+  }
+  .main-nav-list {
+    flex-direction: column;
+    gap: 4rem;
+  }
+  .main-nav-link:link,
+  .main-nav-link:visited {
+    font-size: 3rem;
+  }
+  /* Toggle checkbox interactions */
+  .nav-toggle-checkbox:checked ~ .main-nav {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+  }
+  .nav-toggle-checkbox:checked + .btn-mobile-nav .icon-menu {
+    display: none;
+  }
+  .nav-toggle-checkbox:checked + .btn-mobile-nav .icon-close {
+    display: block;
+    color: var(--color-primary);
+  }
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 1.2rem 2.4rem rgba(0, 0, 0, 0.03);
+    background-color: rgba(253, 242, 233, 0.95);
+    backdrop-filter: blur(8px);
+  }
+  /* Grid Layout collapses */
+  .grid--3-cols,
+  .grid--4-cols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .diets-list-container {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+  .diets {
+    padding: 0;
+  }
+  .step-img-box:nth-child(2) {
+    grid-row: 1;
+  }
+  .step-img-box:nth-child(6) {
+    grid-row: 5;
+  }
+  /* CTA */
+  .cta {
+    grid-template-columns: 1fr;
+  }
+  .cta-img-box {
+    height: 32rem;
+    grid-row: 1;
+  }
+  .cta-text-box {
+    padding: 4.8rem;
+  }
+}
+/* --- 544px (Mobile Phones) --- */
+@media (max-width: 544px) {
+  .grid--2-cols,
+  .grid--3-cols,
+  .grid--4-cols {
+    grid-template-columns: 1fr;
+  }
+  .section-hero {
+    padding: 2.4rem 0 6.4rem 0;
+  }
+  .hero-img {
+    width: 100%;
+  }
+  .logos {
+    justify-content: center;
+    gap: 3.2rem;
+  }
+  .step-img-box {
+    grid-row: auto !important;
+  }
+  .step-text-box {
+    grid-row: auto !important;
+  }
+  .step-img {
+    width: 50%;
+  }
+  .testimonials {
+    grid-template-columns: 1fr;
+  }
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .pricing-plan {
+    width: 100%;
+  }
+  .cta-form {
+    grid-template-columns: 1fr;
+  }
+  .btn--form {
+    margin-top: 1.6rem;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    row-gap: 4.8rem;
+  }
+  .logo-col {
+    align-items: center;
+    text-align: center;
+  }
+  .social-links {
+    justify-content: center;
+  }
+  .footer-heading,
+  .contacts {
+    text-align: center;
+  }
+  .footer-nav {
+    align-items: center;
+  }
+}
